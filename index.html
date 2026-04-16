@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daisy's Authentic Jamaican Restaurant</title>
+  <meta name="description" content="Daisy's Authentic Jamaican Restaurant – Bringing the bold, vibrant flavors of Jamaica to Cypress, TX." />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ===== NAVIGATION ===== -->
+  <header class="site-header" id="site-header">
+    <nav class="navbar">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-icon">🌿</span>
+        <span class="logo-text">Daisy's</span>
+      </a>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#contact" class="nav-cta">Order Now</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-tagline">Taste the Island</p>
+      <h1 class="hero-title">Daisy's Authentic<br />Jamaican Restaurant</h1>
+      <p class="hero-sub">Bold spices. Real flavors. Straight from the heart of Jamaica — right here in Cypress, TX.</p>
+      <div class="hero-buttons">
+        <a href="#menu" class="btn btn-primary">View Our Menu</a>
+        <a href="#contact" class="btn btn-outline">Find Us</a>
+      </div>
+    </div>
+    <div class="hero-scroll-indicator">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ===== BANNER ===== -->
+  <div class="banner">
+    <div class="banner-track">
+      <span>Jerk Chicken</span>
+      <span class="sep">✦</span>
+      <span>Oxtail Stew</span>
+      <span class="sep">✦</span>
+      <span>Curry Goat</span>
+      <span class="sep">✦</span>
+      <span>Ackee &amp; Saltfish</span>
+      <span class="sep">✦</span>
+      <span>Festival Dumplings</span>
+      <span class="sep">✦</span>
+      <span>Rice &amp; Peas</span>
+      <span class="sep">✦</span>
+      <span>Jerk Chicken</span>
+      <span class="sep">✦</span>
+      <span>Oxtail Stew</span>
+      <span class="sep">✦</span>
+      <span>Curry Goat</span>
+      <span class="sep">✦</span>
+      <span>Ackee &amp; Saltfish</span>
+      <span class="sep">✦</span>
+      <span>Festival Dumplings</span>
+      <span class="sep">✦</span>
+      <span>Rice &amp; Peas</span>
+      <span class="sep">✦</span>
+    </div>
+  </div>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="about section" id="about">
+    <div class="container about-grid">
+      <div class="about-visual">
+        <div class="about-img-frame">
+          <div class="about-img-bg"></div>
+          <div class="about-badge">
+            <span class="badge-num">Est.</span>
+            <span class="badge-year">2018</span>
+          </div>
+        </div>
+        <div class="about-flag">
+          <div class="flag-stripe flag-black-left"></div>
+          <div class="flag-cross"></div>
+          <div class="flag-black-right"></div>
+        </div>
+      </div>
+      <div class="about-text">
+        <span class="section-label">Our Story</span>
+        <h2 class="section-title">Where Every Plate<br />Tells a Story</h2>
+        <p>Daisy's was born from a lifelong passion for the food Daisy grew up eating in Jamaica — dishes slow-cooked with love, seasoned with tradition, and served with pride. When she brought those recipes to Cypress, Texas, she brought a piece of home with her.</p>
+        <p>Every dish on our menu is made fresh daily using authentic Jamaican spices, Caribbean herbs, and techniques passed down through generations. Come hungry. Leave family.</p>
+        <div class="about-stats">
+          <div class="stat">
+            <span class="stat-num">100%</span>
+            <span class="stat-label">Authentic Recipes</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">Fresh</span>
+            <span class="stat-label">Made Daily</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">Family</span>
+            <span class="stat-label">Run &amp; Owned</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MENU ===== -->
+  <section class="menu section" id="menu">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Our Menu</span>
+        <h2 class="section-title">Jamaican Favorites</h2>
+        <p class="section-sub">Every dish crafted with authentic island spices and fresh ingredients.</p>
+      </div>
+
+      <div class="menu-tabs">
+        <button class="tab-btn active" data-tab="mains">Mains</button>
+        <button class="tab-btn" data-tab="sides">Sides &amp; More</button>
+        <button class="tab-btn" data-tab="drinks">Drinks &amp; Desserts</button>
+      </div>
+
+      <!-- Mains -->
+      <div class="menu-grid active" id="tab-mains">
+        <div class="menu-card">
+          <div class="menu-card-icon">🍗</div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <h3>Jerk Chicken</h3>
+              <span class="price">$13.99</span>
+            </div>
+            <p>Slow-marinated chicken grilled over pimento wood with our signature dry rub. Smoky, spicy, and unforgettable.</p>
+            <span class="tag hot">Signature</span>
+          </div>
+        </div>
+        <div class="menu-card">
+          <div class="menu-card-icon">🍖</div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <h3>Oxtail Stew</h3>
+              <span class="price">$17.99</span>
+            </div>
+            <p>Tender oxtail braised for hours in a rich brown stew with butter beans, scotch bonnet, and island seasonings.</p>
+            <span class="tag popular">Fan Favorite</span>
+          </div>
+        </div>
+        <div class="menu-card">
+          <div class="menu-card-icon">🥘</div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <h3>Curry Goat</h3>
+              <span class="price">$16.99</span>
+            </div>
+            <p>Fall-off-the-bone goat simmered in a fragrant Jamaican curry blend with potatoes and scotch bonnet pepper.</p>
+            <span class="tag">Classic</span>
+          </div>
+        </div>
+        <div class="menu-card">
+          <div class="menu-card-icon">🐠</div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <h3>Brown Stew Fish</h3>
+              <span class="price">$15.99</span>
+            </div>
+            <p>Whole seasoned snapper fried then smothered in a savory brown stew sauce with onions and peppers.</p>
+            <span class="tag">Seafood</span>
+          </div>
+        </div>
+        <div class="menu-card">
+          <div class="menu-card-icon">🌿</div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <h3>Ackee &amp; Saltfish</h3>
+              <span class="price">$14.99</span>
+            </div>
+            <p>Jamaica's national dish — creamy ackee sautéed with salted codfish, tomatoes, onions, and scotch bonnet.</p>
+            <span class="tag popular">National Dish</span>
+          </div>
+        </div>
+        <div class="menu-card">
+          <div class="menu-card-icon">🍛</div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <h3>Jerk Pork</h3>
+              <span class="price">$14.99</span>
+            </div>
+            <p>Tender pork shoulder marinated in our house jerk seasoning, grilled to perfection with a charred crust.</p>
+            <span class="tag hot">Spicy</span>
+          </div>
+        </div>
+        <div class="menu-card">
+          <div class="menu-card-icon">🐔</div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <h3>Brown Stew Chicken</h3>
+              <span class="price">$13.99</span>
+            </div>
+            <p>Hearty chicken pieces browned and braised in a rich, savory Jamaican stew sauce with carrots and thyme.</p>
+            <span class="tag">Classic</span>
+          </div>
+        </div>
+        <div class="menu-card">
+          <div class="menu-card-icon">🫘</div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <h3>Stew Peas &amp; Rice</h3>
+              <span class="price">$12.99</span>
+            </div>
+            <p>Red kidney beans slow-cooked with pigs' tail and coconut milk, served over fluffy white rice. Pure comfort.</p>
+            <span class="tag">Vegetarian Option</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sides -->
+      <div class="menu-grid" id="tab-sides">
+        <div class="menu-card">
+          <div class="menu-card-icon">🍚</div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <h3>Rice &amp; Peas</h3>
+              <span class="price">$3.99</span>
+            </div>
+            <p>Jamaican staple — long-grain rice cooked in creamy coconut milk with red kidney peas and fresh thyme.</p>
+          </div>
+        </div>
+        <div class="menu-card">
+          <div class="menu-card-icon">🍌</div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <h3>Festival Dumplings</h3>
+              <span class="price">$2.99</span>
+            </div>
+            <p>Sweet, golden-fried cornmeal dumplings — the perfect partner to any jerk dish.</p>
+            <span class="tag popular">Must Try</span>
+          </div>
+        </div>
+        <div class="menu-card">
+          <div class="menu-card-icon">🥬</div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <h3>Cabbage &amp; Carrots</h3>
+              <span class="price">$2.99</span>
+            </div>
+            <p>Lightly sautéed seasoned cabbage and carrots — a light and tasty island side.</p>
+          </div>
+        </div>
+        <div class="menu-card">
+          <div class="menu-card-icon">🍠</div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <h3>Fried Plantain</h3>
+              <span class="price">$3.49</span>
+            </div>
+            <p>Ripe plantains fried until golden and caramelized — sweet, soft, and irresistible.</p>
+          </div>
+        </div>
+        <div class="menu-card">
+          <div class="menu-card-icon">🥟</div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <h3>Jamaican Beef Patty</h3>
+              <span class="price">$3.49</span>
+            </div>
+            <p>Flaky golden pastry stuffed with seasoned ground beef and scotch bonnet. A Jamaican street food icon.</p>
+            <span class="tag popular">Fan Favorite</span>
+          </div>
+        </div>
+        <div class="menu-card">
+          <div class="menu-card-icon">🍞</div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <h3>Hard Dough Bread</h3>
+              <span class="price">$1.99</span>
+            </div>
+            <p>Dense, slightly sweet Jamaican bread — perfect for soaking up every drop of stew.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Drinks & Desserts -->
+      <div class="menu-grid" id="tab-drinks">
+        <div class="menu-card">
+          <div class="menu-card-icon">🌺</div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <h3>Sorrel Drink</h3>
+              <span class="price">$3.49</span>
+            </div>
+            <p>Refreshing hibiscus tea steeped with ginger and cloves. Tart, sweet, and deeply Jamaican.</p>
+            <span class="tag popular">House Special</span>
+          </div>
+        </div>
+        <div class="menu-card">
+          <div class="menu-card-icon">🌱</div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <h3>Irish Moss</h3>
+              <span class="price">$4.49</span>
+            </div>
+            <p>A creamy, spiced sea moss drink blended with vanilla, cinnamon, and nutmeg. Nourishing and delicious.</p>
+          </div>
+        </div>
+        <div class="menu-card">
+          <div class="menu-card-icon">🫚</div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <h3>Ginger Beer</h3>
+              <span class="price">$3.49</span>
+            </div>
+            <p>Homemade Jamaican ginger beer — bold, fiery, and refreshing. Not your average ginger ale.</p>
+          </div>
+        </div>
+        <div class="menu-card">
+          <div class="menu-card-icon">🍮</div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <h3>Rum Cake</h3>
+              <span class="price">$5.99</span>
+            </div>
+            <p>Rich, moist Jamaican rum cake made with dark rum and soaked dried fruits. A celebration in every slice.</p>
+            <span class="tag popular">Dessert Favorite</span>
+          </div>
+        </div>
+        <div class="menu-card">
+          <div class="menu-card-icon">🍌</div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <h3>Banana Fritters</h3>
+              <span class="price">$4.49</span>
+            </div>
+            <p>Sweet ripe banana fritters dusted with sugar and spices — a simple, beloved Jamaican sweet treat.</p>
+          </div>
+        </div>
+        <div class="menu-card">
+          <div class="menu-card-icon">🥤</div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <h3>Tropical Juices</h3>
+              <span class="price">$2.99</span>
+            </div>
+            <p>Rotating selection of fresh tropical juices — mango, pineapple, guava, and passion fruit.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== GALLERY ===== -->
+  <section class="gallery section" id="gallery">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">The Experience</span>
+        <h2 class="section-title">Food Made with Love</h2>
+      </div>
+    </div>
+    <div class="gallery-grid">
+      <div class="gallery-item gi-1">
+        <div class="gallery-overlay">
+          <span>Jerk Chicken</span>
+        </div>
+      </div>
+      <div class="gallery-item gi-2">
+        <div class="gallery-overlay">
+          <span>Oxtail Stew</span>
+        </div>
+      </div>
+      <div class="gallery-item gi-3">
+        <div class="gallery-overlay">
+          <span>Curry Goat</span>
+        </div>
+      </div>
+      <div class="gallery-item gi-4">
+        <div class="gallery-overlay">
+          <span>Rice &amp; Peas</span>
+        </div>
+      </div>
+      <div class="gallery-item gi-5">
+        <div class="gallery-overlay">
+          <span>Festival Dumplings</span>
+        </div>
+      </div>
+      <div class="gallery-item gi-6">
+        <div class="gallery-overlay">
+          <span>Rum Cake</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== HOURS & CONTACT ===== -->
+  <section class="contact section" id="contact">
+    <div class="container contact-grid">
+
+      <div class="contact-info">
+        <span class="section-label">Visit Us</span>
+        <h2 class="section-title">Come Hungry,<br />Leave Happy</h2>
+
+        <div class="info-block">
+          <div class="info-icon">📍</div>
+          <div>
+            <strong>Location</strong>
+            <p>20220 FM 529 Suite 150<br />Cypress, TX 77433</p>
+            <a
+              href="https://maps.google.com/?q=20220+FM+529+Suite+150+Cypress+TX+77433"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="map-link"
+            >Get Directions →</a>
+          </div>
+        </div>
+
+        <div class="info-block">
+          <div class="info-icon">🕐</div>
+          <div>
+            <strong>Hours</strong>
+            <table class="hours-table">
+              <tr><td>Monday – Thursday</td><td>11am – 9pm</td></tr>
+              <tr><td>Friday – Saturday</td><td>11am – 10pm</td></tr>
+              <tr><td>Sunday</td><td>12pm – 8pm</td></tr>
+            </table>
+          </div>
+        </div>
+
+        <div class="info-block">
+          <div class="info-icon">📞</div>
+          <div>
+            <strong>Phone</strong>
+            <p><a href="tel:+12812000000">(281) 200-0000</a></p>
+          </div>
+        </div>
+
+        <div class="info-block">
+          <div class="info-icon">📧</div>
+          <div>
+            <strong>Email</strong>
+            <p><a href="mailto:hello@daisysjamaican.com">hello@daisysjamaican.com</a></p>
+          </div>
+        </div>
+
+        <div class="social-links">
+          <a href="#" aria-label="Facebook" class="social-btn">f</a>
+          <a href="#" aria-label="Instagram" class="social-btn">in</a>
+          <a href="#" aria-label="Twitter/X" class="social-btn">𝕏</a>
+        </div>
+      </div>
+
+      <div class="contact-form-wrap">
+        <h3>Send Us a Message</h3>
+        <form class="contact-form" id="contact-form" novalidate>
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name" placeholder="Jane Smith" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="jane@example.com" required />
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <select id="subject" name="subject">
+              <option value="">Select a topic…</option>
+              <option value="reservation">Reservation</option>
+              <option value="catering">Catering Inquiry</option>
+              <option value="feedback">Feedback</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="How can we help you?" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+          <div class="form-success" id="form-success">
+            Thank you! We'll get back to you soon. 🌿
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MAP EMBED ===== -->
+  <div class="map-section">
+    <iframe
+      title="Daisy's Authentic Jamaican Restaurant Location"
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3457.0!2d-95.6!3d29.9!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2s20220+FM+529+Suite+150%2C+Cypress%2C+TX+77433!5e0!3m2!1sen!2sus!4v1234567890"
+      width="100%"
+      height="400"
+      style="border:0;"
+      allowfullscreen=""
+      loading="lazy"
+      referrerpolicy="no-referrer-when-downgrade"
+    ></iframe>
+  </div>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="logo-icon">🌿</span>
+        <span class="logo-text">Daisy's</span>
+        <p>Authentic Jamaican Restaurant<br />Cypress, TX</p>
+      </div>
+      <div class="footer-links">
+        <a href="#about">About</a>
+        <a href="#menu">Menu</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <p class="footer-copy">&copy; 2026 Daisy's Authentic Jamaican Restaurant. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
